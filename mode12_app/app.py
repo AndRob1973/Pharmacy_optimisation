@@ -58,7 +58,7 @@ ui.apply_global_styles()
 
 # Workflow-oriented navigation: portfolio → data → capacity → prioritisation → schedule → review.
 pages = [
-    st.Page("pages/01_Portfolio_Overview.py", title="Overviews", icon="🏠", default=True),
+    st.Page("pages/01_Portfolio_Overview.py", title="Overview", icon="🏠", default=True),
     st.Page("pages/06_Data_Assumptions.py", title="Trials", icon="🧪"),
     st.Page("pages/05_Capacity_Planning.py", title="Capacity", icon="⚙️"),
     st.Page("pages/02_Trial_Prioritisation.py", title="Prioritise", icon="🎯"),
